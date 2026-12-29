@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  
+  <circle cx="120" cy="120" r="116" fill="#ffffff" />
+
+  
+  <circle cx="120" cy="120" r="112" fill="none" stroke="#082447" stroke-width="5" />
+
+  
+  <circle cx="120" cy="120" r="104" fill="none" stroke="#22C55E" stroke-width="3" />
+
+  
+  <text x="86" y="128" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="800" fill="#082447" text-anchor="end" letter-spacing="-1">
+    inv
+  </text>
+
+  
+  <g transform="translate(106, 115)">
+    
+    <circle cx="0" cy="0" r="14" fill="none" stroke="#0284C7" stroke-width="4.5" />
+    
+    <path d="M5 -22 L-8 3 H-1 L-6 23 L10 -3 H2 Z" fill="#4ADE80" stroke="#ffffff" stroke-width="0.6" stroke-linejoin="round" />
+  </g>
+
+  
+  <text x="125" y="128" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="800" fill="#082447" text-anchor="start" letter-spacing="-1">
+    lute
+  </text>
+
+  
+  <text x="120" y="152" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#082447" text-anchor="middle" letter-spacing="0.8">
+    ENERGIZING A BETTER TOMORROW
+  </text>
+</svg>

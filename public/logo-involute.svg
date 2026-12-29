@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 48" fill="none" role="img" aria-label="Involute">
+  <rect x="0" y="6" width="36" height="36" rx="10" fill="#0F4C81"/>
+  <circle cx="18" cy="24" r="10" stroke="#22C55E" stroke-width="2.5"/>
+  <path d="M19.5 16L13 25H18L16.5 32L23 23H18L19.5 16Z" fill="#22C55E"/>
+  <text x="46" y="30" fill="#0A2E4F" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.02em">involute</text>
+  <text x="46" y="42" fill="#16A34A" font-family="system-ui, -apple-system, sans-serif" font-size="7.5" font-weight="600" letter-spacing="0.12em">ENERGIZING A BETTER TOMORROW</text>
+</svg>

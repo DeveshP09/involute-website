@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #ffffff;
+  color: #0a2e4f;
+  overflow-x: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+@keyframes spinSlow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes spinReverse {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+@keyframes pingSlow {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.75;
+  }
+  100% {
+    transform: scale(1.65);
+    opacity: 0;
+  }
+}
+
+@keyframes boltPulse {
+  0%, 100% {
+    transform: scale(1);
+    filter: drop-shadow(0 0 2px rgba(52, 211, 153, 0.4));
+  }
+  50% {
+    transform: scale(1.08);
+    filter: drop-shadow(0 0 10px rgba(52, 211, 153, 0.95));
+  }
+}
+
+@keyframes waveFlow {
+  0%, 100% {
+    stroke-dashoffset: 0;
+    opacity: 0.35;
+  }
+  50% {
+    stroke-dashoffset: 24;
+    opacity: 0.95;
+  }
+}
+
+@keyframes floatSpark {
+  0%, 100% {
+    transform: translateY(0) scale(0.8);
+    opacity: 0.2;
+  }
+  50% {
+    transform: translateY(-8px) scale(1.2);
+    opacity: 1;
+  }
+}
+
+.animate-spin-slow {
+  animation: spinSlow 14s linear infinite;
+}
+
+.animate-spin-reverse {
+  animation: spinReverse 6s linear infinite;
+}
+
+.animate-ping-slow {
+  animation: pingSlow 2.6s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+.animate-bolt-pulse {
+  animation: boltPulse 2s ease-in-out infinite;
+}
+
+.energy-wave {
+  stroke-dasharray: 12 8;
+  animation: waveFlow 2.5s ease-in-out infinite;
+}
+
+.energy-wave-delayed {
+  stroke-dasharray: 10 10;
+  animation: waveFlow 2.5s ease-in-out 1.25s infinite;
+}
+
+.spark-1 { animation: floatSpark 2.8s ease-in-out infinite; }
+.spark-2 { animation: floatSpark 3.2s ease-in-out 0.8s infinite; }
+.spark-3 { animation: floatSpark 2.4s ease-in-out 1.5s infinite; }
