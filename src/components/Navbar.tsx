@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { ChevronDown, Menu, X } from "lucide-react";
 import { BATTERY_PACK_LINKS, BRAND, NAV_LINKS } from "@/data/coolbat";
@@ -208,9 +209,12 @@ export default function Navbar() {
         >
           {/* Circular Logo Container */}
           <span className="relative flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-full border border-brand-blue/15 bg-white shadow-sm transition-transform duration-200 group-hover:scale-105">
-            <img
+            <Image
               src="/gemini-svg.svg"
               alt={BRAND.name}
+              width={44}
+              height={44}
+              priority
               className="h-full w-full object-contain p-0.5"
             />
           </span>

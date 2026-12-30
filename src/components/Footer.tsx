@@ -16,9 +16,6 @@ export default function Footer() {
           </p>
         </div>
         <div className="flex flex-wrap items-center justify-center gap-5 text-xs text-white/80">
-          <a href={BRAND.websiteUrl} target="_blank" rel="noopener noreferrer" className="hover:text-brand-blueLight">
-            {BRAND.website}
-          </a>
           <a href={`mailto:${BRAND.email}`} className="hover:text-brand-blueLight">
             {BRAND.email}
           </a>
